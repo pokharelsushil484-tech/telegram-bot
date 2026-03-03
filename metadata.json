@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Telegram Bot",
+  "description": "A Telegram bot integrated with Gemini AI to respond to user messages.",
+  "requestFramePermissions": []
+}
